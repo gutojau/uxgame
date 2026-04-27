@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jogo da Memória - Animais</title>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Nunito:wght@400;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="stars-bg" id="starsBg"></div>
+  <div class="sun"></div>
+  <div class="cloud cloud-1" style="left:-200px"></div>
+  <div class="cloud cloud-2" style="left:-100px"></div>
+  <div class="cloud cloud-3" style="left:-200px"></div>
+
+  <div class="container">
+    <div class="title">🐾 Jogo da Memória</div>
+    <div class="subtitle">Encontre os pares de animais!</div>
+
+    <div class="stats">
+      <div class="stat-box"><span class="stat-icon">🎯</span> Tentativas: <strong id="attempts">0</strong></div>
+      <div class="stat-box"><span class="stat-icon">⭐</span> Pares: <strong id="pairs">0</strong> / 8</div>
+      <div class="stat-box"><span class="stat-icon">⏱️</span> <strong id="timer">0</strong>s</div>
+    </div>
+
+    <div class="grid" id="grid"></div>
+
+    <button class="btn btn-primary" onclick="startGame()">🔄 Novo Jogo</button>
+  </div>
+
+  <!-- Tela de vitória -->
+  <div class="win-screen" id="winScreen">
+    <div class="win-box">
+      <span class="win-emoji">🎉</span>
+      <div class="win-stars" id="winStars">⭐⭐⭐</div>
+      <div class="win-title">Parabéns!</div>
+      <div class="win-text" id="winText">Você encontrou todos os pares!</div>
+      <button class="btn btn-primary" onclick="closeWin()">Jogar de Novo! 🎮</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
